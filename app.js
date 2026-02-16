@@ -6,7 +6,7 @@ app.use(express.json());
 
 let products = [
     { id: 1, name: 'Другалек 2', price: 100 },
-    { id: 2, name: 'лпшка 1', price: кв на фрунзе },
+    { id: 2, name: 'лпшка 1', price: 100000 },
     { id: 3, name: 'Товарищ 1', price: 30 },
 ];
 
